@@ -19,7 +19,8 @@ For example, if you do the following:
 * doadd( "action 2" )
 * dofirst( "action 3" )
 
-You get:
+The result is:
+
 1. action 3 (25)
 2. action 1 (25)
 3. action 2 (25)
@@ -31,6 +32,7 @@ With priorities:
 * dofirst( "action 4", 25 )
 
 You get:
+
 1. action 2 (20)
 2. action 3 (20)
 3. action 4 (25)

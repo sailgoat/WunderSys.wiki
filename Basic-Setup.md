@@ -15,4 +15,4 @@ If you use Concoctions do `wconfig usetransmutation` false, if Transmutation the
 * `wconfig profile copy <source_profile> <dest_profile>` - Copy the settings from one profile into another
 * `swp <profile_name>` - Switch profiles
 
-Typically, you'll want to create a new profile. Configure your keepup/defup defences (`wshow keepup/defup`. Then move your priorities around in `wshow defprio`.
+Typically, you'll want to create a new profile. Configure your keepup/defup defences (`wshow keepup/defup`). Then move your priorities around in `wshow defprio`.

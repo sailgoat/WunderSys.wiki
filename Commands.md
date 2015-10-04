@@ -1,3 +1,10 @@
+# Auto Mounting
+| Alias | Description
+|-----------------| ------------
+`wconfig havevault (true|false)` | Configure if you should use MOUNT or VAULT
+`va` | Toggle automounting
+`va <mount>` | Set your mount and enable automounting
+
 # Do Queue
 | Function      | Alias  | Parameters | Description
 | ------------- |-----------------| ------------| --- |

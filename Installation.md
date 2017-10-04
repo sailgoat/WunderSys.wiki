@@ -1,5 +1,3 @@
-# Installation
-
 Here's a quick guide to getting started with WunderSys.
 
 1) Download the latest WunderSys.xml release [here](https://github.com/sailgoat/WunderSys/releases) and log onto Achaea with Mudlet 2.1 or higher.

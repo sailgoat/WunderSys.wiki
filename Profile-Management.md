@@ -1,4 +1,3 @@
-# Profiles
 * `wshow` - Displays your existing and current profiles.
 * `wconfig profile new <profile_name>` - Add a new profile. Fails if the profile name already exists
 * `wconfig profile delete <profile_name>` - Delete a profile.

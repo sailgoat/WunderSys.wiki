@@ -1,3 +1,3 @@
 # Getting Started
 [[Installation]]
-[[General Settings]
+[[General Settings]]

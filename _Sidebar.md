@@ -4,3 +4,5 @@
 [[Installation]]
 
 [[General Settings]]
+
+[[Profile Management]]

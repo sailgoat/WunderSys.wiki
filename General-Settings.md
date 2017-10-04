@@ -1,5 +1,3 @@
-# General Settings
-
 Here's a quick overview of the general settings of WunderSys that you can view using `wshow settings`. To configure any of these options, use the `wconfig` alias like so: `wconfig siphealth 80`. You should see a message from the system confirming the changes.
 
 `usetransmutation` : Can be true or false. If true, uses minerals to cure. Otherwise, relies on herbs.

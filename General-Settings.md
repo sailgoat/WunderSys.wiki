@@ -20,7 +20,7 @@ Here's a quick overview of the general settings of WunderSys that you can view u
 
 `unsoftpausehealth` : Will automatically unpause the softpaused system if your health falls below this percentage (numbers only).
 
-`usemoss` : 
+`usemoss` : `true` to enable use of moss (herbs) or potash (transmutation). `false` to disable.
 
 `mosshealth`, `mossmana` : 
 

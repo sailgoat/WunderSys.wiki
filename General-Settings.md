@@ -22,18 +22,18 @@ Here's a quick overview of the general settings of WunderSys that you can view u
 
 `usemoss` : `true` to enable use of moss (herbs) or potash (transmutation). `false` to disable.
 
-`mosshealth`, `mossmana` : 
+`mosshealth`, `mossmana` : The percentage at which you'll begin to use moss for curing health and mana, respectively (numbers only).
 
-`useinsomnia`, `usefocus`, `useclot`, `userage` :  
+`useinsomnia`, `usefocus`, `useclot`, `userage` :  `true` to enable automatic use of these curing options. `false` to disable. 
 
-`autotree` : 
+`autotree` : `true` to allow serverside curing to use the tree tattoo automatically. `false` to disable.
 
-`aeonblock` : 
+`aeonblock` : `true` to allow WunderSys to block commands in favor of curing aeon. `false` to disable.
 
-`parrystrategy` : 
+`parrystrategy` : Selects a parry strategy. Currently only `lasthit` is enabled, parrying whichever of your limbs was hit last.
 
-`profileonburst` : 
+`profileonburst` : Tells the system which profile to use when starburst activates. `basic` is the default.
 
-`profileondeath` : 
+`profileondeath` : Tells the system which profile to use after true death. `basic` is the default.
 
 
